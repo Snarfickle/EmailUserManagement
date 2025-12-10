@@ -1,0 +1,28 @@
+.user-form {
+  margin-top: 20px;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+.user-form label {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.user-form input {
+  padding: 8px;
+  margin-top: 5px;
+}
+
+.user-form button {
+  margin-top: 15px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.error-text {
+  color: red;
+  font-size: 0.9em;
+  margin: 5px 0;
+}

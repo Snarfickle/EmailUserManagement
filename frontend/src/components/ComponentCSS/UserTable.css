@@ -1,0 +1,54 @@
+.user-table-container {
+  margin-top: 20px;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.user-table th,
+.user-table td {
+  border: 1px solid #ddd;
+  padding: 8px 12px;
+}
+
+.user-table th {
+  background-color: #f4f4f4;
+  text-align: left;
+}
+
+.user-table tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+.empty-message {
+  color: #666;
+  font-style: italic;
+}
+.delete-btn {
+  padding: 6px 10px;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #c0392b;
+}
+.edit-btn {
+  padding: 6px 10px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+.edit-btn:hover {
+  background-color: #2980b9;
+}
